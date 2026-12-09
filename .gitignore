@@ -6,3 +6,6 @@ TestResults/
 publish/
 TechnicianPlatform/App_Data/
 TechnicianPlatform/wwwroot/uploads/
+.DS_Store
+Thumbs.db
+*.tmp

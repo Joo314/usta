@@ -1,3 +1,3 @@
-/* Scoped styles for _Layout. The Taska look lives in wwwroot/css/site.css (brand "H": navy #1D2B44 + yellow #FFC400). */
+/* Scoped styles for _Layout. The Usta look lives in wwwroot/css/site.css (brand "H": navy #1D2B44 + yellow #FFC400). */
 a { color: var(--primary); }
 a:hover { color: var(--primary-light); }
