@@ -8,6 +8,8 @@ A web platform that connects customers with verified technicians near them. A cu
 
 Graduation project, 6 students, 3 weeks, built from scratch in ASP.NET Core (.NET 8). Arabic and English, light and dark themes.
 
+**Live site:** [usta.runasp.net](https://usta.runasp.net)
+
 ## Roles
 
 | Role | What they do |
@@ -59,9 +61,10 @@ Secrets (Gmail, Google, Stripe) go in User Secrets, never in Git. Full setup: [R
 | Document | Link |
 | --- | --- |
 | Project documentation (idea, problem, goals, features, architecture) | [Documentation/Usta-Project-Documentation.pdf](Documentation/Usta-Project-Documentation.pdf) |
+| Stakeholder analysis | [Documentation/Stakeholder-Analysis.md](Documentation/Stakeholder-Analysis.md) ([PDF](Documentation/Stakeholder-Analysis.pdf)) |
 | API and endpoints | [Documentation/API-Documentation.md](Documentation/API-Documentation.md) |
 | Database: ERD and SQL script | [Database/ERD.png](Database/ERD.png) · [Database/usta-database.sql](Database/usta-database.sql) · migrations in `TechnicianPlatform.DAL/Migrations` |
-| Presentation | [Presentation/Usta-Presentation.pptx](Presentation/Usta-Presentation.pptx) · roadmap infographic: [PNG](Presentation/Roadmap/usta-roadmap.png) ([HTML](Presentation/Roadmap/usta-roadmap.html)) |
+| Presentation | [PDF](Presentation/Usta-Presentation.pdf) · [PowerPoint](Presentation/Usta-Presentation.pptx) · roadmap infographic: [PNG](Presentation/Roadmap/usta-roadmap.png) ([HTML](Presentation/Roadmap/usta-roadmap.html)) |
 | Requirements (SRS) | [SRS/Usta-SRS-MVP.md](SRS/Usta-SRS-MVP.md) ([PDF](SRS/Usta-SRS-MVP.pdf)) |
 | Classes specifications | [Classes/Usta-Classes-Specifications.md](Classes/Usta-Classes-Specifications.md) ([PDF](Classes/Usta-Classes-Specifications.pdf)) |
 | UI / UX, sitemap, user flows | [UI-UX](UI-UX/UI-UX.md) |
