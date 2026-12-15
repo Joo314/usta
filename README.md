@@ -8,7 +8,7 @@ A web platform that connects customers with verified technicians near them. A cu
 
 Graduation project, 6 students, 3 weeks, built from scratch in ASP.NET Core (.NET 8). Arabic and English, light and dark themes.
 
-**Live site:** [usta.runasp.net](https://usta.runasp.net)
+**Live site:** [usta.runasp.net](https://usta.runasp.net) · **Demo video:** [Google Drive](https://drive.google.com/drive/folders/1DLJtNYtkrqXG_0DjXvM9OZ5ZCwPFVxsd?usp=sharing)
 
 ## Roles
 
