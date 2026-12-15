@@ -71,4 +71,6 @@ Secrets (Gmail, Google, Stripe) go in User Secrets, never in Git. Full setup: [R
 
 ## Team
 
-Hager Maher · Menna Mohamed · Sara Beshoi · Zeyad Mohamed · Loay Khalifa · Joo
+**Team Leader:** Youssef
+
+**Members:** Hager Maher · Menna Mohamed · Sara Beshoi · Zeyad Mohamed · Loay Khalifa
